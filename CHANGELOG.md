@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 
 ## [Unreleased]
 
+## [1.9.0] - 2026-11-30
+
 ### Added
 
 - `node` role: `rke2_audit_policy` (+ `rke2_audit_policy_path`, `rke2_audit_log_path` / `_maxage` / `_maxbackup` / `_maxsize`) — kube-apiserver audit policy as a dict. Written on servers before `rke2-server` starts; the role adds `audit-policy-file` and `audit-log-*` to `config.yaml` itself.
